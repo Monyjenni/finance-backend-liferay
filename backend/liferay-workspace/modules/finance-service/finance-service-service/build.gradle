@@ -1,0 +1,12 @@
+dependencies {
+	api project(":modules:finance-service:finance-service-api")
+
+	compileOnly group: "com.liferay.portal", name: "release.portal.api"
+}
+
+buildService {
+	apiDir = "../finance-service-api/src/main/java"
+	testDir = "../finance-service-test/src/testIntegration/java"
+}
+
+group = "com.myfinnie.finance"

@@ -1,0 +1,7 @@
+Bundle-Name: finance-web
+Bundle-SymbolicName: com.myfinnie.finance.web
+Bundle-Version: 1.0.0
+Export-Package: com.myfinnie.finance.web.constants
+Provide-Capability:\
+	liferay.language.resources;\
+		resource.bundle.base.name="content.Language"
