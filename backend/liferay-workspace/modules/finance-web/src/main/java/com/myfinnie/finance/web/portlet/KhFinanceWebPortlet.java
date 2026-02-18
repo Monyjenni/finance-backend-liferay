@@ -13,11 +13,10 @@ import org.osgi.service.component.annotations.Component;
  */
 @Component(
 	property = {
-		"com.liferay.portlet.display-category=category.sample",
+		"com.liferay.portlet.display-category=Finance",
 		"com.liferay.portlet.header-portlet-css=/css/main.css",
 		"com.liferay.portlet.instanceable=true",
-		"javax.portlet.display-name=KhFinanceWeb",
-		"javax.portlet.init-param.template-path=/",
+		"javax.portlet.display-name=Finance",
 		"javax.portlet.init-param.view-template=/view.jsp",
 		"javax.portlet.name=" + KhFinanceWebPortletKeys.KHFINANCEWEB,
 		"javax.portlet.resource-bundle=content.Language",
